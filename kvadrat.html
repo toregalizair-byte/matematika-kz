@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Квадрат теңдеу</title>
+  <script src="access.js" defer></script>
+</head>
+<body class="access-locked">
+  <noscript class="access-noscript">Сайтты ашу үшін JavaScript-ті қосыңыз.</noscript>
+
+  <!-- Жоғарғы жолақ -->
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Мәзір" aria-expanded="false" aria-controls="topicMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <span class="topbar-spacer" aria-hidden="true"></span>
+    <button class="theme-btn" id="themeBtn" aria-label="Түнгі режим" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span></button>
+  </header>
+
+  <!-- Сол жақ мәзір -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="topicMenu" aria-label="Тақырыптар">
+    <div class="sidebar-head">
+      <h2>Тақырыптар</h2>
+      <button class="close-btn" id="closeBtn" aria-label="Жабу">&times;</button>
+    </div>
+    <a class="topic-link active" aria-current="page" href="kvadrat.html"><span class="num">1</span>Квадрат теңдеулер</a>
+    <a class="topic-link" href="tensizdik.html"><span class="num">2</span>Теңсіздіктер</a>
+    <a class="topic-link" href="logarifm.html"><span class="num">3</span>Логарифмдер</a>
+
+    <a class="topic-link" href="indukciya.html"><span class="num">4</span>Математикалық индукция</a>
+
+    <div class="divider"></div>
+    <a class="topic-link" href="anyqtama.html"><span class="num">?</span>Кейбір сөздерге анықтама</a>
+    <a class="topic-link" href="bailanys.html"><span class="num">&#9993;</span>Кері байланыс</a>
+  </aside>
+
+  <!-- Бет басы -->
+  <section class="hero">
+    <h1>Квадрат теңдеу</h1>
+  </section>
+
+  <main class="page">
+
+    <!-- 1. Теория -->
+    <details class="section" open>
+      <summary>
+        <span class="icon">x&sup2;</span>
+        <span class="label">Квадрат теңдеу дегеніміз не?</span>
+        <span class="chevron"></span>
+      </summary>
+      <div class="content">
+
+      <p>Квадрат теңдеу дегеніміз &mdash; құрамында белгілі бір айнымалы бар теңдеу. Ол айнымалының ең үлкен дәрежесі &mdash; екі.</p>
+
+      <p>Қысқа, анық мысал:</p>
+      <div class="line formula math"><i>ax</i>&sup2; + <i>bx</i> + <i>c</i> = 0</div>
+
+      <ul>
+        <li><i>x</i> &mdash; атап өткен айнымалы. Мәні белгісіз, әдетте айнымалы <i>x</i> ретінде келеді, бірақ басқа кіші латын әрпімен де белгіленуі мүмкін;</li>
+        <li><i>a</i>, <i>b</i> және <i>c</i> &mdash; коэффициенттер деп аталады. Олардың орнында сандар тұрады.</li>
+      </ul>
+
+      <p>Квадрат теңдеулерді екі түрлі әдіспен шығаруға болады: бірі &mdash; дискриминант арқылы, ал екіншісі &mdash; Виет теоремасы арқылы. Дискриминант әдісі қарапайым әрі көпшілікке жеңіл болғандықтан, соны келтірейік. Оның формуласы мынадай:</p>
+
+      <div class="line formula math"><i>D</i> = <i>b</i>&sup2; &minus; 4<i>ac</i></div>
+
+      <div class="line formula math">
+        <i>x</i><sub>1,2</sub> =
+        <span class="frac">
+          <span>&minus;<i>b</i> &plusmn; <span class="sqrt">&radic;<span class="rad"><i>D</i></span></span></span>
+          <span>2<i>a</i></span>
+        </span>
+      </div>
+
+      <p><i>D</i> &mdash; дискриминант белгісі.</p>
+      <p>Мұндағы <i>a</i>, <i>b</i> және <i>c</i> &mdash; теңдеудегі әлгі коэффициенттер.</p>
+    </div>
+    </details>
+
+    <!-- 2. Мысалдар -->
+    <details class="section">
+      <summary>
+        <span class="icon">D</span>
+        <span class="label">Квадрат теңдеулерге мысал есептер</span>
+        <span class="chevron"></span>
+      </summary>
+      <div class="content">
+
+      <!-- 1-мысал -->
+      <div class="example math">
+        <span class="n">1</span>
+        <div class="line"><i>x</i>&sup2; &minus; 9<i>x</i> + 14 = 0.</div>
+        <div class="line"><i>D</i> = (&minus;9)&sup2; &minus; 4 &middot; 14 = 81 &minus; 56 = 25 = 5&sup2;</div>
+        <div class="line">
+          <i>x</i><sub>1,2</sub> =
+          <span class="frac"><span>9 &plusmn; 5</span><span>2 &middot; 1</span></span> =
+          <span class="cases">
+            <span class="brace">{</span>
+            <span class="rows">
+              <span><span class="frac"><span>9 + 5</span><span>2</span></span> = 7</span>
+              <span><span class="frac"><span>9 &minus; 5</span><span>2</span></span> = 2.</span>
+            </span>
+          </span>
+        </div>
+        <div class="answer">Жауабы: <i>x</i> = 7; 2.</div>
+      </div>
+
+      <!-- 2-мысал -->
+      <div class="example math">
+        <span class="n">2</span>
+        <div class="line"><i>x</i>&sup2; &minus; 8<i>x</i> + 12 = 0.</div>
+        <div class="line"><i>D</i> = (&minus;8)&sup2; &minus; 4 &middot; 12 = 64 &minus; 48 = 16 = 4&sup2;</div>
+        <div class="line">
+          <i>x</i><sub>1,2</sub> =
+          <span class="frac"><span>8 &plusmn; 4</span><span>2 &middot; 1</span></span> =
+          <span class="cases">
+            <span class="brace">{</span>
+            <span class="rows">
+              <span><span class="frac"><span>8 + 4</span><span>2</span></span> = 6</span>
+              <span><span class="frac"><span>8 &minus; 4</span><span>2</span></span> = 2.</span>
+            </span>
+          </span>
+        </div>
+        <div class="answer">Жауабы: <i>x</i> = 6; 2.</div>
+      </div>
+
+      <!-- 3-мысал -->
+      <div class="example math">
+        <span class="n">3</span>
+        <div class="line"><i>x</i>&sup2; + 6<i>x</i> + 5 = 0.</div>
+        <div class="line"><i>D</i> = 6&sup2; &minus; 4 &middot; 5 = 36 &minus; 20 = 16 = 4&sup2;</div>
+        <div class="line">
+          <i>x</i><sub>1,2</sub> =
+          <span class="frac"><span>&minus;6 &plusmn; 4</span><span>2 &middot; 1</span></span> =
+          <span class="cases">
+            <span class="brace">{</span>
+            <span class="rows">
+              <span><span class="frac"><span>&minus;6 + 4</span><span>2</span></span> = &minus;1</span>
+              <span><span class="frac"><span>&minus;6 &minus; 4</span><span>2</span></span> = &minus;5.</span>
+            </span>
+          </span>
+        </div>
+        <div class="answer">Жауабы: <i>x</i> = &minus;1; &minus;5.</div>
+      </div>
+
+      <!-- 4-мысал -->
+      <div class="example math">
+        <span class="n">4</span>
+        <div class="line">(2<i>x</i> + 3)(6 &minus; 3<i>x</i>) = 0.</div>
+        <div class="line">(2<i>x</i> + 3)(6 &minus; 3<i>x</i>) = 12<i>x</i> &minus; 6<i>x</i>&sup2; + 18 &minus; 9<i>x</i> = &minus;6<i>x</i>&sup2; + 3<i>x</i> + 18 = 0.</div>
+        <div class="line">&minus;6<i>x</i>&sup2; + 3<i>x</i> + 18 = 0.</div>
+        <div class="line"><i>D</i> = 9 + (&minus;4 &middot; (&minus;6) &middot; 18) = 9 + 432 = 441 = 21&sup2;</div>
+        <div class="line">
+          <i>x</i><sub>1,2</sub> =
+          <span class="frac"><span>&minus;3 &plusmn; 21</span><span>&minus;6 &middot; 2</span></span> =
+          <span class="cases">
+            <span class="brace">{</span>
+            <span class="rows">
+              <span>
+                <span class="frac"><span>&minus;3 + 21</span><span>&minus;12</span></span> =
+                <span class="frac"><span>18</span><span>&minus;12</span></span> =
+                <span class="frac"><span>3</span><span>&minus;2</span></span> =
+                &minus;<span class="frac"><span>3</span><span>2</span></span>
+              </span>
+              <span>
+                <span class="frac"><span>&minus;3 &minus; 21</span><span>&minus;12</span></span> =
+                <span class="frac"><span>&minus;24</span><span>&minus;12</span></span> = 2.
+              </span>
+            </span>
+          </span>
+        </div>
+        <div class="answer">Жауабы: <i>x</i> = &minus;<span class="frac"><span>3</span><span>2</span></span>; 2.</div>
+      </div>
+
+      <!-- 5-мысал -->
+      <div class="example math">
+        <span class="n">5</span>
+        <div class="line"><i>x</i>&sup2; &minus; 2<i>x</i> + 2 = &minus;5<i>x</i>.</div>
+        <div class="line"><i>x</i>&sup2; &minus; 2<i>x</i> + 2 + 5<i>x</i> = 0.</div>
+        <div class="line"><i>x</i>&sup2; + 3<i>x</i> + 2 = 0.</div>
+        <div class="line"><i>D</i> = 9 &minus; 4 &middot; 2 = 9 &minus; 8 = 1.</div>
+        <div class="line">
+          <i>x</i><sub>1,2</sub> =
+          <span class="frac"><span>&minus;3 &plusmn; 1</span><span>2 &middot; 1</span></span> =
+          <span class="cases">
+            <span class="brace">{</span>
+            <span class="rows">
+              <span>
+                <span class="frac"><span>&minus;3 + 1</span><span>2</span></span> =
+                <span class="frac"><span>&minus;2</span><span>2</span></span> = &minus;1
+              </span>
+              <span>
+                <span class="frac"><span>&minus;3 &minus; 1</span><span>2</span></span> =
+                <span class="frac"><span>&minus;4</span><span>2</span></span> = &minus;2.
+              </span>
+            </span>
+          </span>
+        </div>
+        <div class="answer">Жауабы: <i>x</i> = &minus;1; &minus;2.</div>
+      </div>
+    </div>
+    </details>
+
+    <!-- 3. Практика -->
+    <details class="section">
+      <summary>
+        <span class="icon">&#9998;</span>
+        <span class="label">Практика бөлімі</span>
+        <span class="chevron"></span>
+      </summary>
+      <div class="content">
+        <p>Өз бетінше шығаруға арналған есептер:</p>
+        <div class="tasks math">
+        <div class="task">1) (<i>x</i> + 3)(<i>x</i> &minus; 4) = 0.</div>
+        <div class="task">2) 8<i>c</i>&sup2; + 8<i>c</i> = 0.</div>
+        <div class="task">3) <i>t</i>&sup2; = 9<i>t</i> &minus; 14.</div>
+        <div class="task">4) (<i>x</i> &minus; 5)&sup2; &minus; <i>x</i>&sup2; = 3.</div>
+        <div class="task">5) <i>x</i>&sup2; &minus; 7<i>x</i> + 12 = 0.</div>
+        <div class="task">6) 2<i>x</i>&sup2; &minus; 9<i>x</i> + 4 = 0.</div>
+        <div class="task">7) 3<i>x</i>&sup2; &minus; 12<i>x</i> + 9 = 0.</div>
+        <div class="task">8) <i>x</i>&sup2; + 2<i>x</i> &minus; 15 = 0.</div>
+        <div class="task">9) 2<i>x</i>&sup2; + 5<i>x</i> &minus; 3 = 0.</div>
+        <div class="task">10) 3<i>x</i>&sup2; &minus; 5<i>x</i> &minus; 2 = 0.</div>
+        <div class="task">11) 3<i>x</i>&sup2; &minus; 11<i>x</i> + 6 = 0.</div>
+        <div class="task">12) 4<i>x</i>&sup2; + 4<i>x</i> &minus; 15 = 0.</div>
+        <div class="task">13)
+          <span class="frac"><span><i>y</i>(<i>y</i> &minus; 7)</span><span>3</span></span> &minus; 1 =
+          <span class="frac"><span>11<i>y</i></span><span>10</span></span> &minus;
+          <span class="frac"><span><i>y</i> &minus; 4</span><span>3</span></span>.
+        </div>
+        <div class="task">14)
+          <span class="frac"><span>4<i>y</i>&sup2; + <i>y</i></span><span>3</span></span> &minus;
+          <span class="frac"><span><i>y</i>&sup2; + 17</span><span>9</span></span> =
+          <span class="frac"><span>5<i>y</i> &minus; 1</span><span>6</span></span>.
+        </div>
+        <div class="task">15)
+          <span class="frac"><span>3<i>x</i>&sup2;</span><span>2</span></span> &minus;
+          <span class="frac"><span>7<i>x</i></span><span>3</span></span> &minus;
+          <span class="frac"><span>5</span><span>6</span></span> = 0.
+        </div>
+      </div>
+      </div>
+    </details>
+
+  </main>
+
+  <footer class="footer">&copy; 2026</footer>
+
+  <script>
+    // Сол жақ мәзір
+    const body = document.body;
+    const menuBtn = document.getElementById("menuBtn");
+    const closeBtn = document.getElementById("closeBtn");
+    const overlay = document.getElementById("overlay");
+    const mobile = window.matchMedia("(max-width: 900px)");
+    function setMenu(open) {
+      const show = open && mobile.matches;
+      body.classList.toggle("menu-open", show);
+      menuBtn.setAttribute("aria-expanded", String(show));
+    }
+    menuBtn.onclick = () => setMenu(!body.classList.contains("menu-open"));
+    closeBtn.onclick = () => { setMenu(false); menuBtn.focus(); };
+    overlay.onclick = () => setMenu(false);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && body.classList.contains("menu-open")) {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    if (mobile.addEventListener) mobile.addEventListener("change", () => setMenu(false));
+    else if (mobile.addListener) mobile.addListener(() => setMenu(false));
+
+    // Түнгі режим (таңдау браузерде сақталады)
+    const root = document.documentElement;
+    const themeBtn = document.getElementById("themeBtn");
+    function setTheme(t) {
+      root.setAttribute("data-theme", t);
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Күндізгі режим" : "Түнгі режим");
+      themeBtn.setAttribute("aria-pressed", String(t === "dark"));
+      try { localStorage.setItem("theme", t); } catch (e) {}
+    }
+    try { if (localStorage.getItem("theme") === "dark") setTheme("dark"); } catch (e) {}
+    themeBtn.onclick = () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Логарифмдер</title>
+  <script src="access.js" defer></script>
+</head>
+<body class="access-locked">
+  <noscript class="access-noscript">Сайтты ашу үшін JavaScript-ті қосыңыз.</noscript>
+
+  <!-- Жоғарғы жолақ -->
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Мәзір" aria-expanded="false" aria-controls="topicMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <span class="topbar-spacer" aria-hidden="true"></span>
+    <button class="theme-btn" id="themeBtn" aria-label="Түнгі режим" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span></button>
+  </header>
+
+  <!-- Сол жақ мәзір -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="topicMenu" aria-label="Тақырыптар">
+    <div class="sidebar-head">
+      <h2>Тақырыптар</h2>
+      <button class="close-btn" id="closeBtn" aria-label="Жабу">&times;</button>
+    </div>
+    <a class="topic-link" href="kvadrat.html"><span class="num">1</span>Квадрат теңдеулер</a>
+    <a class="topic-link" href="tensizdik.html"><span class="num">2</span>Теңсіздіктер</a>
+    <a class="topic-link active" aria-current="page" href="logarifm.html"><span class="num">3</span>Логарифмдер</a>
+
+    <a class="topic-link" href="indukciya.html"><span class="num">4</span>Математикалық индукция</a>
+
+    <div class="divider"></div>
+    <a class="topic-link" href="anyqtama.html"><span class="num">?</span>Кейбір сөздерге анықтама</a>
+    <a class="topic-link" href="bailanys.html"><span class="num">&#9993;</span>Кері байланыс</a>
+  </aside>
+
+  <!-- Бет басы -->
+  <section class="hero">
+    <h1>Логарифмдер</h1>
+  </section>
+
+  <main class="empty-page">
+    <p class="empty">Әзірше бос</p>
+  </main>
+
+  <footer class="footer">&copy; 2026</footer>
+
+  <script>
+    // Сол жақ мәзір
+    const body = document.body;
+    const menuBtn = document.getElementById("menuBtn");
+    const closeBtn = document.getElementById("closeBtn");
+    const overlay = document.getElementById("overlay");
+    const mobile = window.matchMedia("(max-width: 900px)");
+    function setMenu(open) {
+      const show = open && mobile.matches;
+      body.classList.toggle("menu-open", show);
+      menuBtn.setAttribute("aria-expanded", String(show));
+    }
+    menuBtn.onclick = () => setMenu(!body.classList.contains("menu-open"));
+    closeBtn.onclick = () => { setMenu(false); menuBtn.focus(); };
+    overlay.onclick = () => setMenu(false);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && body.classList.contains("menu-open")) {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    if (mobile.addEventListener) mobile.addEventListener("change", () => setMenu(false));
+    else if (mobile.addListener) mobile.addListener(() => setMenu(false));
+
+    // Түнгі режим (таңдау браузерде сақталады)
+    const root = document.documentElement;
+    const themeBtn = document.getElementById("themeBtn");
+    function setTheme(t) {
+      root.setAttribute("data-theme", t);
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Күндізгі режим" : "Түнгі режим");
+      themeBtn.setAttribute("aria-pressed", String(t === "dark"));
+      try { localStorage.setItem("theme", t); } catch (e) {}
+    }
+    try { if (localStorage.getItem("theme") === "dark") setTheme("dark"); } catch (e) {}
+    themeBtn.onclick = () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  </script>
+</body>
+</html>
