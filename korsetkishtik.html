@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css?v=4.3">
+  <title>Көрсеткіштік теңдеулер</title>
+  <script src="access.js?v=4.1" defer></script>
+</head>
+<body class="access-locked">
+  <noscript class="access-noscript">Сайтты ашу үшін JavaScript-ті қосыңыз.</noscript>
+
+  <!-- Жоғарғы жолақ -->
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-label="Мәзір" aria-expanded="false" aria-controls="topicMenu">
+      <span></span><span></span><span></span>
+    </button>
+    <span class="topbar-spacer" aria-hidden="true"></span>
+    <button class="theme-btn" id="themeBtn" aria-label="Түнгі режим" aria-pressed="false"><span class="theme-icon" aria-hidden="true"></span></button>
+  </header>
+
+  <!-- Сол жақ мәзір -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="topicMenu" aria-label="Тақырыптар">
+    <div class="sidebar-head">
+      <h2>Тақырыптар</h2>
+      <button class="close-btn" id="closeBtn" aria-label="Жабу">&times;</button>
+    </div>
+    <a class="topic-link" href="kvadrat.html"><span class="num">1</span>Квадрат теңдеулер</a>
+    <a class="topic-link" href="indukciya.html"><span class="num">2</span>Математикалық индукция</a>
+    <a class="topic-link" href="tensizdik.html"><span class="num">3</span>Теңсіздіктер</a>
+    <a class="topic-link" href="logarifm.html"><span class="num">4</span>Логарифмдер</a>
+    <a class="topic-link active" aria-current="page" href="korsetkishtik.html"><span class="num">5</span>Көрсеткіштік теңдеулер</a>
+
+    <div class="divider"></div>
+    <a class="topic-link" href="anyqtama.html"><span class="num">?</span>Кейбір сөздерге анықтама</a>
+    <a class="topic-link" href="bailanys.html"><span class="num">&#9993;</span>Кері байланыс</a>
+  </aside>
+
+  <!-- Бет басы -->
+  <section class="hero">
+    <h1>Көрсеткіштік теңдеулер</h1>
+  </section>
+
+  <main class="page powers">
+    <details class="section" open>
+      <summary><span class="label">Көрсеткіштік теңдеу дегеніміз не?</span><span class="chevron"></span></summary>
+      <div class="content">
+        <p><strong>Көрсеткіштік теңдеу</strong> — белгісіз сан дәреже көрсеткішінде орналасқан теңдеу.</p>
+        <p><strong>Мысалы:</strong></p>
+        <div class="line math">2<sup><i>x</i></sup> = 8</div>
+        <p>Яғни 8 санын алу үшін 2-ні нешінші дәрежеге шығаруымыз керек? Әрине, 3-дәрежеге.</p>
+        <p>Сонда <span class="math"><i>x</i> = 3</span>.</p>
+        <p><strong>Көрсеткіштік теңдеулерді қалай шығарамыз?</strong></p>
+        <p>Теңдіктің екі жағындағы негіздерді бірдей етуге тырысамыз. Негіздері бірдей болған кезде дәреже көрсеткіштерін теңестіреміз.</p>
+        <div class="line math">2<sup><i>x</i></sup> = 16<br>2<sup><i>x</i></sup> = 2<sup>4</sup><br><i>x</i> = 4</div>
+        <p><strong>Есіңде сақта!</strong></p>
+        <p><span class="math"><i>a</i><sup><i>m</i></sup> = <i>a</i><sup><i>n</i></sup></span> болса, <span class="math"><i>m</i> = <i>n</i></span>.</p>
+        <p>Мұндағы <span class="math"><i>a</i> &gt; 0</span> және <span class="math"><i>a</i> ≠ 1</span>.</p>
+      </div>
+    </details>
+    <details class="section">
+      <summary><span class="label">Көрсеткіштік теңдеулерге мысал есептер</span><span class="chevron"></span></summary>
+      <div class="content">
+        <div class="example">
+          <span class="n">1</span>
+          <div class="line math">3<sup><i>x</i></sup> = 27</div>
+          <div class="line math">3<sup><i>x</i></sup> = 3<sup>3</sup> <span class="hint">{27 санын 3-тің дәрежесі түрінде жазамыз.}</span></div>
+          <div class="line math"><i>x</i> = 3 <span class="hint">{Негіздері бірдей болғандықтан, дәрежелерін теңестіреміз.}</span></div>
+          <div class="answer">Жауабы: <i>x</i> = 3.</div>
+        </div>
+        <div class="example">
+          <span class="n">2</span>
+          <div class="line math">2<sup><i>x</i> + 1</sup> = 32</div>
+          <div class="line math">2<sup><i>x</i> + 1</sup> = 2<sup>5</sup> <span class="hint">{32 санын 2-нің дәрежесі түрінде жазамыз.}</span></div>
+          <div class="line math"><i>x</i> + 1 = 5</div>
+          <div class="line math"><i>x</i> = 5 − 1 <span class="hint">{1-ді оңға жылжытамыз, ол таңбасын өзгертеді.}</span></div>
+          <div class="line math"><i>x</i> = 4</div>
+          <div class="answer">Жауабы: <i>x</i> = 4.</div>
+        </div>
+        <div class="example">
+          <span class="n">3</span>
+          <div class="line math">5<sup>2<i>x</i> − 1</sup> = 125</div>
+          <div class="line math">5<sup>2<i>x</i> − 1</sup> = 5<sup>3</sup></div>
+          <div class="line math">2<i>x</i> − 1 = 3</div>
+          <div class="line math">2<i>x</i> = 3 + 1</div>
+          <div class="line math">2<i>x</i> = 4</div>
+          <div class="line math"><i>x</i> = <span class="frac"><span>4</span><span>2</span></span> <span class="hint">{Екі жағын да 2-ге бөлеміз.}</span></div>
+          <div class="line math"><i>x</i> = 2</div>
+          <div class="answer">Жауабы: <i>x</i> = 2.</div>
+        </div>
+        <div class="example">
+          <span class="n">4</span>
+          <div class="line math">4<sup><i>x</i></sup> = 2<sup><i>x</i> + 3</sup></div>
+          <div class="line math">(2<sup>2</sup>)<sup><i>x</i></sup> = 2<sup><i>x</i> + 3</sup> <span class="hint">{4 санын 2-нің дәрежесі түрінде жазамыз.}</span></div>
+          <div class="line math">2<sup>2<i>x</i></sup> = 2<sup><i>x</i> + 3</sup> <span class="hint">{Дәрежелерді көбейтеміз.}</span></div>
+          <div class="line math">2<i>x</i> = <i>x</i> + 3</div>
+          <div class="line math">2<i>x</i> − <i>x</i> = 3</div>
+          <div class="line math"><i>x</i> = 3</div>
+          <div class="answer">Жауабы: <i>x</i> = 3.</div>
+        </div>
+        <div class="example">
+          <span class="n">5</span>
+          <div class="line math">8<sup><i>x</i> − 1</sup> = 4<sup><i>x</i> + 1</sup></div>
+          <div class="line math">(2<sup>3</sup>)<sup><i>x</i> − 1</sup> = (2<sup>2</sup>)<sup><i>x</i> + 1</sup> <span class="hint">{Екі жақтың да негізін 2-ге келтіреміз.}</span></div>
+          <div class="line math">2<sup>3(<i>x</i> − 1)</sup> = 2<sup>2(<i>x</i> + 1)</sup></div>
+          <div class="line math">3(<i>x</i> − 1) = 2(<i>x</i> + 1)</div>
+          <div class="line math">3<i>x</i> − 3 = 2<i>x</i> + 2 <span class="hint">{Жақшаларды ашамыз.}</span></div>
+          <div class="line math">3<i>x</i> − 2<i>x</i> = 2 + 3</div>
+          <div class="line math"><i>x</i> = 5</div>
+          <div class="answer">Жауабы: <i>x</i> = 5.</div>
+        </div>
+        <div class="example">
+          <span class="n">6</span>
+          <div class="line math">9<sup><i>x</i> − 1</sup> · 27<sup><i>x</i> + 1</sup> = <span class="frac"><span>1</span><span>81</span></span></div>
+          <div class="line math">(3<sup>2</sup>)<sup><i>x</i> − 1</sup> · (3<sup>3</sup>)<sup><i>x</i> + 1</sup> = 3<sup>−4</sup> <span class="hint">{Барлығының негізін 3-ке келтіреміз.}</span></div>
+          <div class="line math">3<sup>2<i>x</i> − 2</sup> · 3<sup>3<i>x</i> + 3</sup> = 3<sup>−4</sup></div>
+          <div class="line math">3<sup>2<i>x</i> − 2 + 3<i>x</i> + 3</sup> = 3<sup>−4</sup> <span class="hint">{Негіздері бірдей болғандықтан, көбейту кезінде дәрежелерін қосамыз.}</span></div>
+          <div class="line math">5<i>x</i> + 1 = −4</div>
+          <div class="line math">5<i>x</i> = −4 − 1</div>
+          <div class="line math">5<i>x</i> = −5</div>
+          <div class="line math"><i>x</i> = −1</div>
+          <div class="answer">Жауабы: <i>x</i> = −1.</div>
+        </div>
+        <div class="example">
+          <span class="n">7</span>
+          <div class="line math">2<sup><i>x</i> + 2</sup> + 2<sup><i>x</i> − 1</sup> = 72</div>
+          <div class="line math">2<sup><i>x</i> − 1</sup> · 2<sup>3</sup> + 2<sup><i>x</i> − 1</sup> = 72 <span class="hint">{Себебі <span class="math"><i>x</i> + 2 = <i>x</i> − 1 + 3</span>.}</span></div>
+          <div class="line math">2<sup><i>x</i> − 1</sup>(8 + 1) = 72 <span class="hint">{Ортақ көбейткішті жақшаның сыртына шығарамыз.}</span></div>
+          <div class="line math">2<sup><i>x</i> − 1</sup> · 9 = 72</div>
+          <div class="line math">2<sup><i>x</i> − 1</sup> = <span class="frac"><span>72</span><span>9</span></span></div>
+          <div class="line math">2<sup><i>x</i> − 1</sup> = 8</div>
+          <div class="line math">2<sup><i>x</i> − 1</sup> = 2<sup>3</sup></div>
+          <div class="line math"><i>x</i> − 1 = 3</div>
+          <div class="line math"><i>x</i> = 4</div>
+          <div class="answer">Жауабы: <i>x</i> = 4.</div>
+        </div>
+        <div class="example">
+          <span class="n">8</span>
+          <div class="line math">4<sup><i>x</i></sup> − 10 · 2<sup><i>x</i></sup> + 16 = 0</div>
+          <div class="line math">(2<sup><i>x</i></sup>)² − 10 · 2<sup><i>x</i></sup> + 16 = 0</div>
+          <div class="line math">2<sup><i>x</i></sup> = <i>t</i> <span class="hint">{Жаңа айнымалы енгіземіз.}</span></div>
+          <div class="line math"><i>t</i><sup>2</sup> − 10<i>t</i> + 16 = 0 <span class="hint">{Өзіміз білетін квадрат теңдеу шықты.}</span></div>
+          <div class="line math"><i>D</i> = (−10)² − 4 · 1 · 16 = 36 = 6²</div>
+          <div class="line math root-line"><span class="unit"><i>t</i><sub>1,2</sub> = <span class="frac"><span>10 ± 6</span><span>2 · 1</span></span> =</span> <span class="cases"><span class="brace">{</span><span class="rows"><span><span class="frac"><span>10 + 6</span><span>2</span></span> = 8</span><span><span class="frac"><span>10 − 6</span><span>2</span></span> = 2</span></span></span></div>
+          <div class="line math"><span class="unit">2<sup><i>x</i></sup> = 8</span> <span class="or">немесе</span> <span class="unit">2<sup><i>x</i></sup> = 2</span> <span class="hint">{Енді орнына қайта қоямыз.}</span></div>
+          <div class="line math"><span class="unit">2<sup><i>x</i></sup> = 2<sup>3</sup></span> <span class="or">немесе</span> <span class="unit">2<sup><i>x</i></sup> = 2<sup>1</sup></span></div>
+          <div class="line math"><i>x</i><sub>1</sub> = 3,&emsp;<i>x</i><sub>2</sub> = 1</div>
+          <div class="answer">Жауабы: <i>x</i> = 1; 3.</div>
+        </div>
+        <div class="example">
+          <span class="n">9</span>
+          <div class="line math">3<sup><i>x</i> + 1</sup> + 3<sup>2 − <i>x</i></sup> = 28</div>
+          <div class="line math">3 · 3<sup><i>x</i></sup> + <span class="frac"><span>9</span><span>3<sup><i>x</i></sup></span></span> = 28</div>
+          <div class="line math">3<sup><i>x</i></sup> = <i>t</i> <span class="hint">{Жаңа айнымалы енгіземіз.}</span></div>
+          <div class="line math">3<i>t</i> + <span class="frac"><span>9</span><span><i>t</i></span></span> = 28</div>
+          <div class="line math">3<i>t</i><sup>2</sup> + 9 = 28<i>t</i> <span class="hint">{Екі жағын да <i>t</i>-ға көбейтеміз.}</span></div>
+          <div class="line math">3<i>t</i><sup>2</sup> − 28<i>t</i> + 9 = 0</div>
+          <div class="line math"><i>D</i> = (−28)² − 4 · 3 · 9 = 676 = 26²</div>
+          <div class="line math root-line"><span class="unit"><i>t</i><sub>1,2</sub> = <span class="frac"><span>28 ± 26</span><span>2 · 3</span></span> =</span> <span class="cases"><span class="brace">{</span><span class="rows"><span><span class="frac"><span>28 + 26</span><span>6</span></span> = 9</span><span><span class="frac"><span>28 − 26</span><span>6</span></span> = <span class="frac"><span>1</span><span>3</span></span></span></span></span></div>
+          <div class="line math"><span class="unit">3<sup><i>x</i></sup> = 9</span> <span class="or">немесе</span> <span class="unit">3<sup><i>x</i></sup> = <span class="frac"><span>1</span><span>3</span></span></span></div>
+          <div class="line math"><span class="unit">3<sup><i>x</i></sup> = 3<sup>2</sup></span> <span class="or">немесе</span> <span class="unit">3<sup><i>x</i></sup> = 3<sup>−1</sup></span></div>
+          <div class="line math"><i>x</i><sub>1</sub> = 2,&emsp;<i>x</i><sub>2</sub> = −1</div>
+          <div class="answer">Жауабы: <i>x</i> = 2; −1.</div>
+        </div>
+        <div class="example">
+          <span class="n">10</span>
+          <div class="line math">12 · 4<sup><i>x</i></sup> − 35 · 6<sup><i>x</i></sup> + 18 · 9<sup><i>x</i></sup> = 0</div>
+          <div class="line math">12 · <span class="frac"><span>4<sup><i>x</i></sup></span><span>9<sup><i>x</i></sup></span></span> − 35 · <span class="frac"><span>6<sup><i>x</i></sup></span><span>9<sup><i>x</i></sup></span></span> + 18 = 0 <span class="hint">{Барлық мүшелерді <span class="math">9<sup><i>x</i></sup></span>-ке бөлеміз.}</span></div>
+          <div class="line math">12<span class="unit"><span class="paren">(</span><span class="frac"><span>4</span><span>9</span></span><span class="paren">)</span><sup><i>x</i></sup></span> − 35<span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> + 18 = 0</div>
+          <div class="line math">12<span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup>2<i>x</i></sup></span> − 35<span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> + 18 = 0</div>
+          <div class="line math"><span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> = <i>t</i> <span class="hint">{Жаңа айнымалы енгіземіз.}</span></div>
+          <div class="line math">12<i>t</i><sup>2</sup> − 35<i>t</i> + 18 = 0</div>
+          <div class="line math"><i>D</i> = (−35)² − 4 · 12 · 18 = 361 = 19²</div>
+          <div class="line math root-line"><span class="unit"><i>t</i><sub>1,2</sub> = <span class="frac"><span>35 ± 19</span><span>2 · 12</span></span> =</span> <span class="cases"><span class="brace">{</span><span class="rows"><span><span class="frac"><span>35 + 19</span><span>24</span></span> = <span class="frac"><span>9</span><span>4</span></span></span><span><span class="frac"><span>35 − 19</span><span>24</span></span> = <span class="frac"><span>2</span><span>3</span></span></span></span></span></div>
+          <div class="line math"><span class="unit"><span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> = <span class="frac"><span>9</span><span>4</span></span></span> <span class="or">немесе</span> <span class="unit"><span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> = <span class="frac"><span>2</span><span>3</span></span></span></div>
+          <div class="line math"><span class="unit"><span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> = <span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup>−2</sup></span></span> <span class="or">немесе</span> <span class="unit"><span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup><i>x</i></sup></span> = <span class="unit"><span class="paren">(</span><span class="frac"><span>2</span><span>3</span></span><span class="paren">)</span><sup>1</sup></span></span></div>
+          <div class="line math"><i>x</i><sub>1</sub> = −2,&emsp;<i>x</i><sub>2</sub> = 1</div>
+          <div class="answer">Жауабы: <i>x</i> = −2; 1.</div>
+        </div>
+      </div>
+    </details>
+    <details class="section">
+      <summary><span class="label">Практика бөлімі</span><span class="chevron"></span></summary>
+      <div class="content">
+        <div class="tasks math">
+          <div class="task"><strong>1.</strong>&nbsp;2<sup><i>x</i> + 3</sup> + 2<sup><i>x</i> − 1</sup> = 4<sup><i>x</i></sup> + 4</div>
+          <div class="task"><strong>2.</strong>&nbsp;9<sup><i>x</i> + 1</sup> − 3<sup><i>x</i> + 3</sup> = 3<sup><i>x</i> + 1</sup> − 9</div>
+          <div class="task"><strong>3.</strong>&nbsp;5<sup><i>x</i> + 1</sup> + 5<sup>2 − <i>x</i></sup> = 130</div>
+          <div class="task"><strong>4.</strong>&nbsp;<span class="frac"><span>4<sup><i>x</i></sup> − 4</span><span>2<sup><i>x</i></sup> − 2</span></span> = 6 + 2<sup>5 − <i>x</i></sup></div>
+          <div class="task"><strong>5.</strong>&nbsp;6 · 4<sup><i>x</i></sup> − 13 · 6<sup><i>x</i></sup> + 6 · 9<sup><i>x</i></sup> = 0</div>
+          <div class="task"><strong>6.</strong>&nbsp;4<sup><i>x</i>² − 3<i>x</i> + 2</sup> − 5 · 2<sup><i>x</i>² − 3<i>x</i> + 2</sup> + 4 = 0</div>
+          <div class="task"><strong>7.</strong>&nbsp;8<sup><i>x</i></sup> − 7 · 4<sup><i>x</i></sup> + 14 · 2<sup><i>x</i></sup> − 8 = 0</div>
+          <div class="task"><strong>8.</strong>&nbsp;<span class="unit">4<span class="paren">(</span>4<sup><i>x</i></sup> + <span class="frac"><span>1</span><span>4<sup><i>x</i></sup></span></span><span class="paren">)</span></span> − <span class="unit">16<span class="paren">(</span>2<sup><i>x</i></sup> + <span class="frac"><span>1</span><span>2<sup><i>x</i></sup></span></span><span class="paren">)</span></span> + 23 = 0</div>
+          <div class="task"><strong>9.</strong>&nbsp;6 · 27<sup><i>x</i></sup> − 19 · 18<sup><i>x</i></sup> + 19 · 12<sup><i>x</i></sup> − 6 · 8<sup><i>x</i></sup> = 0</div>
+          <div class="task"><strong>10.</strong>&nbsp;8 · 16<sup><i>x</i></sup> − 54 · 8<sup><i>x</i></sup> + 101 · 4<sup><i>x</i></sup> − 54 · 2<sup><i>x</i></sup> + 8 = 0</div>
+        </div>
+      </div>
+    </details>
+  </main>
+
+  <footer class="footer">&copy; 2026</footer>
+
+  <script>
+    // Сол жақ мәзір
+    const body = document.body;
+    const menuBtn = document.getElementById("menuBtn");
+    const closeBtn = document.getElementById("closeBtn");
+    const overlay = document.getElementById("overlay");
+    const mobile = window.matchMedia("(max-width: 900px)");
+    function setMenu(open) {
+      const show = open && mobile.matches;
+      body.classList.toggle("menu-open", show);
+      menuBtn.setAttribute("aria-expanded", String(show));
+    }
+    menuBtn.onclick = () => setMenu(!body.classList.contains("menu-open"));
+    closeBtn.onclick = () => { setMenu(false); menuBtn.focus(); };
+    overlay.onclick = () => setMenu(false);
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && body.classList.contains("menu-open")) {
+        setMenu(false);
+        menuBtn.focus();
+      }
+    });
+    if (mobile.addEventListener) mobile.addEventListener("change", () => setMenu(false));
+    else if (mobile.addListener) mobile.addListener(() => setMenu(false));
+
+    // Түнгі режим (таңдау браузерде сақталады)
+    const root = document.documentElement;
+    const themeBtn = document.getElementById("themeBtn");
+    function setTheme(t) {
+      root.setAttribute("data-theme", t);
+      themeBtn.setAttribute("aria-label", t === "dark" ? "Күндізгі режим" : "Түнгі режим");
+      themeBtn.setAttribute("aria-pressed", String(t === "dark"));
+      try { localStorage.setItem("theme", t); } catch (e) {}
+    }
+    try { if (localStorage.getItem("theme") === "dark") setTheme("dark"); } catch (e) {}
+    themeBtn.onclick = () => setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  </script>
+</body>
+</html>

@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4.3">
   <title>Логарифмдер</title>
-  <script src="access.js" defer></script>
+  <script src="access.js?v=4.1" defer></script>
 </head>
 <body class="access-locked">
   <noscript class="access-noscript">Сайтты ашу үшін JavaScript-ті қосыңыз.</noscript>
@@ -27,10 +27,10 @@
       <button class="close-btn" id="closeBtn" aria-label="Жабу">&times;</button>
     </div>
     <a class="topic-link" href="kvadrat.html"><span class="num">1</span>Квадрат теңдеулер</a>
-    <a class="topic-link" href="tensizdik.html"><span class="num">2</span>Теңсіздіктер</a>
-    <a class="topic-link active" aria-current="page" href="logarifm.html"><span class="num">3</span>Логарифмдер</a>
-
-    <a class="topic-link" href="indukciya.html"><span class="num">4</span>Математикалық индукция</a>
+    <a class="topic-link" href="indukciya.html"><span class="num">2</span>Математикалық индукция</a>
+    <a class="topic-link" href="tensizdik.html"><span class="num">3</span>Теңсіздіктер</a>
+    <a class="topic-link active" aria-current="page" href="logarifm.html"><span class="num">4</span>Логарифмдер</a>
+    <a class="topic-link" href="korsetkishtik.html"><span class="num">5</span>Көрсеткіштік теңдеулер</a>
 
     <div class="divider"></div>
     <a class="topic-link" href="anyqtama.html"><span class="num">?</span>Кейбір сөздерге анықтама</a>
@@ -42,8 +42,85 @@
     <h1>Логарифмдер</h1>
   </section>
 
-  <main class="empty-page">
-    <p class="empty">Әзірше бос</p>
+  <main class="page powers">
+    <details class="section" open>
+      <summary><span class="label">Логарифм дегеніміз не?</span><span class="chevron"></span></summary>
+      <div class="content">
+        <p><strong>Логарифм</strong> — белгілі бір санды алу үшін негізді қандай дәрежеге шығару керектігін көрсететін сан.</p>
+        <p><strong>Мысалы:</strong></p>
+        <div class="line math">2<sup>3</sup> = 8 → <span class="lg">log<sub>2</sub> 8</span> = 3</div>
+        <p>Яғни 8 санын алу үшін 2-ні нешінші дәрежеге шығаруымыз керек? Әрине, 3-дәрежеге.</p>
+      </div>
+    </details>
+    <details class="section">
+      <summary><span class="label">Логарифмге мысал есептер</span><span class="chevron"></span></summary>
+      <div class="content">
+        <div class="example">
+          <span class="n">1</span>
+          <div class="line math"><span class="lg">log<sub>2</sub> 16</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 16</span> = 4 <span class="hint">{Себебі <span class="math">2<sup>4</sup> = 16</span>.}</span></div>
+          <div class="answer">Жауабы: 4.</div>
+        </div>
+        <div class="example">
+          <span class="n">2</span>
+          <div class="line math"><span class="lg">log<sub>2</sub> 8</span> + <span class="lg">log<sub>3</sub> 9</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 8</span> = 3 <span class="hint">{Себебі <span class="math">2<sup>3</sup> = 8</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>3</sub> 9</span> = 2 <span class="hint">{Себебі <span class="math">3<sup>2</sup> = 9</span>.}</span></div>
+          <div class="line math">3 + 2 = 5</div>
+          <div class="answer">Жауабы: 5.</div>
+        </div>
+        <div class="example">
+          <span class="n">3</span>
+          <div class="line math"><span class="lg">log<sub>2</sub> 32</span> − <span class="lg">log<sub>5</sub> 25</span> + <span class="lg">log<sub>3</sub> 81</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 32</span> = 5 <span class="hint">{Себебі <span class="math">2<sup>5</sup> = 32</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>5</sub> 25</span> = 2 <span class="hint">{Себебі <span class="math">5<sup>2</sup> = 25</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>3</sub> 81</span> = 4 <span class="hint">{Себебі <span class="math">3<sup>4</sup> = 81</span>.}</span></div>
+          <div class="line math">5 − 2 + 4 = 3 + 4 = 7</div>
+          <div class="answer">Жауабы: 7.</div>
+        </div>
+        <div class="example">
+          <span class="n">4</span>
+          <div class="line math"><span class="lg">log<sub>2</sub> 16</span> · <span class="lg">log<sub>3</sub> 27</span> − <span class="lg">log<sub>5</sub> 25</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 16</span> = 4 <span class="hint">{Себебі <span class="math">2<sup>4</sup> = 16</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>3</sub> 27</span> = 3 <span class="hint">{Себебі <span class="math">3<sup>3</sup> = 27</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>5</sub> 25</span> = 2 <span class="hint">{Себебі <span class="math">5<sup>2</sup> = 25</span>.}</span></div>
+          <div class="line math">4 · 3 − 2 <span class="hint">{Алдымен көбейтеміз.}</span></div>
+          <div class="line math">12 − 2 = 10</div>
+          <div class="answer">Жауабы: 10.</div>
+        </div>
+        <div class="example">
+          <span class="n">5</span>
+          <div class="line math"><span class="frac wide"><span><span class="unit">(<span class="lg">log<sub>2</sub> 16</span> + <span class="lg">log<sub>3</sub> 9</span>)</span> · <span class="lg">log<sub>5</sub> 125</span></span><span><span class="lg">log<sub>2</sub> 8</span></span></span> − <span class="lg">log<sub>7</sub> 49</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 16</span> = 4 <span class="hint">{Себебі <span class="math">2<sup>4</sup> = 16</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>3</sub> 9</span> = 2 <span class="hint">{Себебі <span class="math">3<sup>2</sup> = 9</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>5</sub> 125</span> = 3 <span class="hint">{Себебі <span class="math">5<sup>3</sup> = 125</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>2</sub> 8</span> = 3 <span class="hint">{Себебі <span class="math">2<sup>3</sup> = 8</span>.}</span></div>
+          <div class="line math"><span class="lg">log<sub>7</sub> 49</span> = 2 <span class="hint">{Себебі <span class="math">7<sup>2</sup> = 49</span>.}</span></div>
+          <div class="line math"><span class="frac"><span>(4 + 2) · 3</span><span>3</span></span> − 2 <span class="hint">{Алдымен жақшаның ішін есептейміз.}</span></div>
+          <div class="line math">= <span class="frac"><span>6 · 3</span><span>3</span></span> − 2 <span class="hint">{Көбейтеміз.}</span></div>
+          <div class="line math">= <span class="frac"><span>18</span><span>3</span></span> − 2 <span class="hint">{Бөлеміз.}</span></div>
+          <div class="line math">= 6 − 2 = 4</div>
+          <div class="answer">Жауабы: 4.</div>
+        </div>
+      </div>
+    </details>
+    <details class="section">
+      <summary><span class="label">Практика бөлімі</span><span class="chevron"></span></summary>
+      <div class="content">
+        <div class="tasks math">
+          <div class="task"><strong>1.</strong>&nbsp;<span class="lg">log<sub>3</sub> 243</span></div>
+          <div class="task"><strong>2.</strong>&nbsp;<span class="lg">log<sub>2</sub> 64</span> + <span class="lg">log<sub>5</sub> 125</span></div>
+          <div class="task"><strong>3.</strong>&nbsp;<span class="lg">log<sub>2</sub> 128</span> − <span class="lg">log<sub>3</sub> 27</span> + <span class="lg">log<sub>4</sub> 16</span></div>
+          <div class="task"><strong>4.</strong>&nbsp;<span class="lg">log<sub>3</sub> 81</span> · <span class="lg">log<sub>2</sub> 32</span> − <span class="lg">log<sub>5</sub> 125</span></div>
+          <div class="task"><strong>5.</strong>&nbsp;(<span class="lg">log<sub>2</sub> 64</span> − <span class="lg">log<sub>3</sub> 9</span>) · <span class="lg">log<sub>5</sub> 125</span> + <span class="lg">log<sub>7</sub> 49</span></div>
+          <div class="task"><strong>6.</strong>&nbsp;<span class="frac"><span><span class="lg">log<sub>2</sub> 256</span> + <span class="lg">log<sub>3</sub> 81</span></span><span><span class="lg">log<sub>5</sub> 25</span></span></span> − <span class="lg">log<sub>4</sub> 16</span></div>
+          <div class="task"><strong>7.</strong>&nbsp;<span class="frac wide"><span><span class="lg">log<sub>2</sub> 32</span> · <span class="lg">log<sub>3</sub> 81</span> − <span class="lg">log<sub>5</sub> 625</span></span><span><span class="lg">log<sub>2</sub> 16</span></span></span></div>
+          <div class="task"><strong>8.</strong>&nbsp;<span class="frac wide"><span><span class="unit">(<span class="lg">log<sub>3</sub> 729</span> − <span class="lg">log<sub>2</sub> 8</span>)</span> · <span class="lg">log<sub>5</sub> 125</span></span><span><span class="lg">log<sub>2</sub> 32</span> − <span class="lg">log<sub>4</sub> 16</span></span></span> + <span class="lg">log<sub>7</sub> 49</span></div>
+          <div class="task"><strong>9.</strong>&nbsp;<span class="frac"><span><span class="lg">log<sub>2</sub> 256</span> + <span class="lg">log<sub>3</sub> 81</span></span><span><span class="lg">log<sub>5</sub> 125</span></span></span> − <span class="frac"><span><span class="lg">log<sub>4</sub> 64</span> · <span class="lg">log<sub>2</sub> 16</span></span><span><span class="lg">log<sub>3</sub> 729</span></span></span></div>
+          <div class="task"><strong>10.</strong>&nbsp;<span class="frac wide"><span><span class="unit">(<span class="lg">log<sub>2</sub> 512</span> − <span class="lg">log<sub>3</sub> 81</span>)</span> <span class="unit">· (<span class="lg">log<sub>5</sub> 125</span> + <span class="lg">log<sub>4</sub> 64</span>)</span></span><span><span class="lg">log<sub>2</sub> 128</span> − <span class="lg">log<sub>3</sub> 9</span></span></span> − <span class="frac"><span><span class="lg">log<sub>7</sub> 343</span> + <span class="lg">log<sub>2</sub> 32</span></span><span><span class="lg">log<sub>5</sub> 25</span></span></span></div>
+        </div>
+      </div>
+    </details>
   </main>
 
   <footer class="footer">&copy; 2026</footer>
